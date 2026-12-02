@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nabd — Clinic booking app · Mohamed Elsadawy</title>
+<meta name="description" content="Nabd: Clinic booking app UI/UX concept by Mohamed Elsadawy.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Inter Tight",system-ui,sans-serif;color:#121212;background:#F2F1EE;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:12px;flex-wrap:wrap}
+.top a{background:#fff;border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px}
+.cover{border-radius:32px;overflow:hidden;display:block;width:100%;height:auto;margin:8px 0 56px}
+.kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#5B3DF5;font-weight:600;margin:0 0 10px}
+h1{font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.03em;margin:0 0 18px}
+h2{font-size:32px;letter-spacing:-.02em;margin:0 0 20px}.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
+.lead{font-size:21px;max-width:760px;color:#3A3A44;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}.meta span{background:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500}
+section{padding:56px 0}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.goal{background:#fff;border-radius:24px;padding:24px;font-size:17px}.goal b{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:40px;display:block;line-height:1;margin-bottom:10px;color:#5B3DF5}
+.flow{display:flex;gap:22px;overflow-x:auto;padding:8px 4px 24px;scroll-snap-type:x mandatory}
+.flow figure{margin:0;flex:0 0 260px;scroll-snap-align:start;display:flex;flex-direction:column;gap:10px}
+.flow img{width:260px;border-radius:30px;box-shadow:0 20px 40px rgba(0,0,0,.12);display:block}
+.flow figcaption{font-size:14px;font-weight:600;color:#5B5B66}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.dec div{background:#121212;color:#EDEDED;border-radius:24px;padding:26px}.dec strong{display:block;font-size:20px;margin-bottom:8px;color:#fff}
+.sys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:14px}
+.sw{border-radius:22px;overflow:hidden;background:#fff}.sw i{display:block;height:110px}.sw span{display:block;padding:12px 14px;font-size:14px;font-weight:600}.sw small{display:block;color:#5B5B66;font-weight:500}
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#fff;border-radius:28px;padding:28px;margin:24px 0 64px}
+.next a.b{background:#121212;color:#fff;border-radius:999px;padding:14px 22px;font-weight:600}
+.note{font-size:14px;color:#5B5B66}
+</style></head><body><div class="wrap">
+<div class="top"><a href="../#work">← Back to portfolio</a><a href="../#contact">Contact</a></div>
+<p class="kick">Clinic booking app · UI/UX concept</p>
+<h1>Nabd</h1>
+<p class="lead">Booking a doctor in Egypt usually means phone calls, busy lines and no idea when the next free slot is. Nabd turns it into a one-minute flow: find a specialist, see real availability and price up front, and pick a time.</p>
+<div class="meta"><span>Role: UI/UX design</span><span>iOS &amp; Android</span><span>6 key screens</span><span>Interactive prototype</span></div>
+<img class="cover" src="img/cover_nabd.jpg" alt="Nabd app screens" style="margin-top:40px">
+<section><h2>Goals</h2><div class="goals"><div class="goal"><b>01</b>Show the next available slot and the price on every doctor card — the two things patients ask about first.</div><div class="goal"><b>02</b>Keep booking to four taps from the home screen.</div><div class="goal"><b>03</b>Make the confirmation feel like a ticket you can show at the clinic.</div></div></section>
+<section><h2>The <span class="serif">flow</span></h2><div class="flow"><figure><img src="img/nabd_Main.jpg" alt="Nabd — Home" loading="lazy"><figcaption>01 · Home</figcaption></figure><figure><img src="img/nabd_Search.jpg" alt="Nabd — Find a doctor" loading="lazy"><figcaption>02 · Find a doctor</figcaption></figure><figure><img src="img/nabd_Doctor.jpg" alt="Nabd — Doctor profile" loading="lazy"><figcaption>03 · Doctor profile</figcaption></figure><figure><img src="img/nabd_Booking.jpg" alt="Nabd — Pick a time" loading="lazy"><figcaption>04 · Pick a time</figcaption></figure><figure><img src="img/nabd_Confirmed.jpg" alt="Nabd — Confirmed" loading="lazy"><figcaption>05 · Confirmed</figcaption></figure><figure><img src="img/nabd_Appointments.jpg" alt="Nabd — My appointments" loading="lazy"><figcaption>06 · My appointments</figcaption></figure></div><p class="note">Scroll sideways to see every screen.</p></section>
+<section><h2>Key <span class="serif">decisions</span></h2><div class="dec"><div><strong>Availability first</strong>Search results lead with “Next available” instead of ratings, because timing is the real decision.</div><div><strong>Honest time picker</strong>Closed days and booked slots stay visible but crossed out, so users understand the schedule instead of guessing.</div><div><strong>Pay-to-confirm state</strong>Video visits that need payment get their own badge and action in “My appointments”.</div></div></section>
+<section><h2>Visual <span class="serif">system</span></h2><div class="sys"><div class="sw"><i style="background:#0E5E5A;border-bottom:1px solid #eee"></i><span>Deep teal<small>#0E5E5A</small></span></div><div class="sw"><i style="background:#FF6B4A;border-bottom:1px solid #eee"></i><span>Coral<small>#FF6B4A</small></span></div><div class="sw"><i style="background:#F3F7F6;border-bottom:1px solid #eee"></i><span>Mist<small>#F3F7F6</small></span></div><div class="sw"><i style="background:#102523;border-bottom:1px solid #eee"></i><span>Ink<small>#102523</small></span></div></div><p class="note" style="margin-top:16px">Typeface: Manrope. All icons are custom line icons on a 24 px grid; every touch target is at least 44 px.</p></section>
+<div class="next"><span style="font-size:20px;font-weight:600">Next concept: Mashwar</span><a class="b" href="mashwar.html">View project →</a></div>
+<p class="note" style="padding-bottom:48px">Concept project — not a client product. Names, people and data are fictional.</p>
+</div></body></html>

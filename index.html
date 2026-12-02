@@ -117,6 +117,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:14px}
     <a href="#about" class="hide-sm">About</a>
     <a href="#stack" class="hide-sm">Stack</a>
     <a href="#work">Work</a>
+    <a href="#concepts" class="hide-sm">Concepts</a>
     <a href="#contact">Contact</a>
   </div>
   <a class="cv" href="cv.pdf" download>Download CV</a>
@@ -167,6 +168,16 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:14px}
     <button type="button" data-f="web" aria-pressed="false">Websites</button>
   </div>
   <div class="grid" id="grid"></div>
+</section>
+
+<section id="concepts" class="wrap">
+  <p class="kicker">UI/UX concepts</p>
+  <h2>Mobile apps, <span class="serif">designed from scratch</span></h2>
+  <div class="grid">
+    <a class="card" href="concepts/nabd.html"><div class="shot"><img src="concepts/img/thumb_nabd.jpg" alt="Nabd clinic booking app screens" loading="lazy" style="object-position:center"></div><div class="cbody"><div class="tags"><span class="tag own">UI/UX concept</span><span class="tag">Healthcare</span><span class="tag">Mobile</span></div><h3>Nabd — Clinic booking</h3><p>Find a doctor, see real availability and price, and book in under a minute.</p><div class="links"><span class="go">View case study →</span></div></div></a>
+    <a class="card" href="concepts/mashwar.html"><div class="shot"><img src="concepts/img/thumb_mashwar.jpg" alt="Mashwar car rental app screens" loading="lazy" style="object-position:center"></div><div class="cbody"><div class="tags"><span class="tag own">UI/UX concept</span><span class="tag">Mobility</span><span class="tag">Dark UI</span></div><h3>Mashwar — Car rental</h3><p>Transparent pricing, live checkout total, and a phone that becomes the car key.</p><div class="links"><span class="go">View case study →</span></div></div></a>
+    <a class="card" href="concepts/omar.html"><div class="shot"><img src="concepts/img/thumb_omar.jpg" alt="Omar Codes coding course app screens" loading="lazy" style="object-position:center"></div><div class="cbody"><div class="tags"><span class="tag own">UI/UX concept</span><span class="tag">EdTech</span><span class="tag">Mobile</span></div><h3>Omar Codes — Coding course</h3><p>One teacher, one clear path: lessons, teaching quizzes and progress.</p><div class="links"><span class="go">View case study →</span></div></div></a>
+  </div>
 </section>
 
 <section id="process" class="wrap">
@@ -236,7 +247,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
 }));
 const links=[...document.querySelectorAll('.pill a')];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
-['top','about','stack','work','contact'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)});
+['top','about','stack','work','concepts','contact'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)});
 if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
  const shapes=[...document.querySelectorAll('.hero .shape')];
  addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
