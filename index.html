@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Elsadawy — Product / UI-UX Designer</title>
+<meta name="description" content="Product / UI-UX designer who also builds. Websites, dashboards and mobile apps in Arabic and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{--ink:#16181D;--muted:#4A4F5A;--bg:#F7F7F5;--card:#fff;--line:#E4E4E0;--accent:#2F4BC7;--accent-soft:#E8ECFB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;margin:0;letter-spacing:-.01em}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 0}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-size:15px;font-weight:500}
+nav a:hover{color:var(--accent)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;border:1px solid var(--ink);transition:.2s}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-accent{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.hero{padding:64px 0 88px;max-width:840px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;font-weight:600}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:640px;margin:24px 0 32px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:40px;margin-top:48px}
+.stats div{display:flex;flex-direction:column}
+.stats strong{font-family:"Space Grotesk";font-size:32px}
+.stats span{color:var(--muted);font-size:14px}
+section{padding-bottom:96px}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.sec-head h2{font-size:36px;font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:14px;font-weight:500;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(22,24,29,.08)}
+.shot{aspect-ratio:16/10;background:var(--accent-soft);position:relative;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.shot .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:"Space Grotesk";font-size:24px;font-weight:600;color:var(--accent);padding:20px;text-align:center}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#F1F2F5;color:var(--muted)}
+.tag.role{background:var(--accent-soft);color:var(--accent)}
+.card h3{font-size:21px;font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .links{margin-top:auto;padding-top:10px;display:flex;gap:16px;font-weight:600;font-size:14px}
+.card .links a{color:var(--accent)}
+.card .links a:hover{text-decoration:underline}
+.soon{color:var(--muted);font-weight:500}
+.dark{background:var(--ink);color:#F7F7F5;border-radius:28px;padding:56px 48px}
+.dark .eyebrow{color:#9DB0FF}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:32px}
+.step{background:#23262E;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.step b{font-family:"Space Grotesk";font-size:26px;color:#9DB0FF;font-weight:600}
+.step span{color:#C4C7CF;font-size:15px}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px}
+.about p{margin:0 0 16px;color:var(--muted);font-size:17px;line-height:1.65}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:500}
+footer{border-top:1px solid var(--line);padding:48px 0 64px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+footer h2{font-size:32px;font-weight:600}
+footer .contact{display:flex;flex-wrap:wrap;gap:22px;font-weight:500}
+footer .contact a:hover{color:var(--accent)}
+.hidden{display:none!important}
+@media (max-width:640px){.dark{padding:40px 24px}nav{gap:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="logo" href="#top">Mohamed Elsadawy</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a>
+    <a class="btn btn-dark" href="cv.pdf" download>Download CV</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <p class="eyebrow">Product / UI-UX Designer · Cairo, Egypt</p>
+  <h1>I design products that are ready to be built — because I build them too.</h1>
+  <p class="lead">Websites, dashboards and mobile apps in Arabic and English. From user flows and wireframes to polished UI and a dev-ready handoff.</p>
+  <div class="ctas">
+    <a class="btn btn-accent" href="#work">See my work</a>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</section>
+
+<section id="work">
+  <div class="sec-head">
+    <h2>Selected work</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="web" aria-pressed="false">Websites</button>
+      <button type="button" data-f="product" aria-pressed="false">Products &amp; apps</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="process">
+  <div class="dark">
+    <p class="eyebrow">How I work</p>
+    <h2 style="font-size:36px;font-weight:600">From problem to shipped screen</h2>
+    <div class="steps">
+      <div class="step"><b>01</b><strong>Discover</strong><span>Who the users are, what the business needs, and what's in the way.</span></div>
+      <div class="step"><b>02</b><strong>Flows</strong><span>Key journeys mapped before a single pixel — so nothing important gets lost.</span></div>
+      <div class="step"><b>03</b><strong>Wireframes → UI</strong><span>Layouts tested early, then polished UI in a consistent visual system.</span></div>
+      <div class="step"><b>04</b><strong>Handoff &amp; build</strong><span>Components, states and RTL/LTR rules that map straight to code.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2 style="font-size:36px;font-weight:600">A designer who speaks developer</h2>
+  <div>
+    <p>I've designed and built websites, donation platforms, SaaS dashboards and mobile apps for clients in Egypt and Saudi Arabia. Because I implement what I design, my work comes with real states, edge cases and components that developers can ship without guessing.</p>
+    <div class="chips">
+      <span>Figma</span><span>User flows</span><span>Wireframing</span><span>Prototyping</span><span>Design systems</span><span>Arabic RTL / English</span><span>Adobe Illustrator</span><span>Photoshop</span><span>React</span><span>Flutter</span>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Let's build something clear.</h2>
+  <div class="contact">
+    <a href="mailto:mohamed.elsadawy92@gmail.com">mohamed.elsadawy92@gmail.com</a>
+    <a href="https://www.behance.net/mohamedels93d0" target="_blank" rel="noopener">Behance</a>
+    <a href="https://github.com/MohamedElsadawy" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</footer>
+
+</div>
+
+<script>
+// Each project: shot = screenshot in /shots (falls back to a placeholder if missing)
+const projects = [
+  {name:"Shefa Al-Orman — Donation Platform", cat:"product", tags:["Web platform","Charity","AR / EN"], role:"Design & Development",
+   desc:"Donation journeys, zakat calculator and donor accounts for a cancer hospital in Upper Egypt.", live:"https://new-shefa-hospital.vercel.app/", shot:"shots/shefa.jpg"},
+  {name:"LammaCart", cat:"product", tags:["E-commerce","Web app"], role:"Design & Development",
+   desc:"Online shopping experience — product discovery, cart and checkout.", live:null, soon:"Launching soon", shot:"shots/lammacart.jpg"},
+  {name:"The Little Mummy", cat:"web", tags:["Game landing page","React"], role:"Design & Development",
+   desc:"Atmospheric landing page for a card game: animated character, how-to-play video, card gallery and store links.", live:null, soon:"Live link coming", shot:"shots/mummy.jpg"},
+  {name:"SOH Africa Oncology Forum 2026", cat:"web", tags:["Event website","Medical"], role:"Design & Development",
+   desc:"Event website and registration for Shefa Al Orman Cancer Hospitals' Africa Oncology Collaboration & Innovation Forum.", live:"https://soh.shefaorman.org/", shot:"shots/soh.jpg"},
+  {name:"Annual Sustainability Conference", cat:"web", tags:["Event website","NGO"], role:"Design & Development",
+   desc:"Event site for Al Orman's sustainability conference — speakers, highlights and venue.", live:"https://annualsustainabilityegypt.com/", shot:"shots/sustainability.jpg"},
+  {name:"SUDUM Holding", cat:"web", tags:["Corporate website","Saudi Arabia"], role:"Design & Development",
+   desc:"Corporate presence for a Saudi investment holding company.", live:"https://sudumholding.com/", shot:"shots/sudum.jpg"},
+  {name:"Al Doban Holding Group", cat:"web", tags:["Corporate website","AR / EN"], role:"Co-design & Development",
+   desc:"Bilingual website presenting a Saudi group's sectors — car rental, contracting, real estate and more.", live:"https://www.aldobangroup.com/", shot:"shots/aldoban.jpg"},
+  {name:"VoiceLang", cat:"web", tags:["Corporate website","Services"], role:"Design & Development",
+   desc:"Website for a translation and localization provider.", live:"https://www.voicelang.com/", shot:"shots/voicelang.jpg"},
+  {name:"Panadora", cat:"web", tags:["Corporate website","Export"], role:"Design & Development",
+   desc:"Product and certification showcase for an Egyptian seeds and herbs exporter.", live:"https://panadora.net/", shot:"shots/panadora.jpg"}
+];
+const grid = document.getElementById('grid');
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+grid.innerHTML = projects.map(p=>`
+  <article class="card" data-cat="${p.cat}">
+    <div class="shot"><div class="ph">${esc(p.name)}</div><img src="${p.shot}" alt="${esc(p.name)} screenshot" loading="lazy" onerror="this.remove()"></div>
+    <div class="body">
+      <div class="tags"><span class="tag role">${esc(p.role)}</span>${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+      <h3>${esc(p.name)}</h3>
+      <p>${esc(p.desc)}</p>
+      <div class="links">${p.live?`<a href="${p.live}" target="_blank" rel="noopener">Visit live ↗</a>`:`<span class="soon">${esc(p.soon||'')}</span>`}</div>
+    </div>
+  </article>`).join('');
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',f!=='all'&&c.dataset.cat!==f));
+}));
+</script>
+</body>
+</html>
